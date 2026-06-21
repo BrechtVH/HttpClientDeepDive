@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HttpClientDemo/HttpClientDemo.csproj" />
+  <Project Path="HttpClientDemoApi/HttpClientDemoApi.csproj" />
+</Solution>
